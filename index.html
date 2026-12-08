@@ -12,10 +12,17 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>Rally Up! — Tennis Idle</title>
-    <script type="module" crossorigin src="./assets/index-Dp6_NV9d.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BNn5HJaa.css">
+    <style>#splash{z-index:1000;background:linear-gradient(#5fb8f2 0%,#a9dcfb 55%,#e8f7ff 100%);place-content:center;justify-items:center;font-family:Fredoka,Trebuchet MS,system-ui,sans-serif;transition:opacity .45s,transform .45s;display:grid;position:fixed;inset:0;overflow:hidden}#splash.splash--out{opacity:0;pointer-events:none;transform:scale(1.06)}#splash:after{content:"";background:linear-gradient(#e08a5c,#c9673e);border-radius:50% 50% 0 0/30% 30% 0 0;height:26vh;position:absolute;bottom:-8vh;left:-10%;right:-10%;box-shadow:inset 0 6px #ffffff59}.splash__court{width:120px;height:150px;position:relative}.splash__ball{transform-origin:50% 100%;width:60px;height:60px;animation:.9s infinite splash-bounce;position:absolute;bottom:14px;left:30px}.splash__ball i{background:radial-gradient(circle at 34% 30%,#f6ff9c 0%,#d4ec34 45%,#a8c41c 100%);border-radius:50%;animation:.9s linear infinite splash-spin;position:absolute;inset:0;overflow:hidden;box-shadow:inset -5px -6px #5a6e002e}.splash__ball i:before,.splash__ball i:after{content:"";border:4px solid #ffffffeb;border-radius:50%;width:60px;height:60px;position:absolute;top:-4px}.splash__ball i:before{left:-42px}.splash__ball i:after{right:-42px}.splash__shadow{background:#1e3c5a47;border-radius:50%;width:52px;height:12px;animation:.9s infinite splash-shadow;position:absolute;bottom:6px;left:34px}@keyframes splash-bounce{0%{animation-timing-function:cubic-bezier(.45,0,.9,.45);transform:translateY(-86px)}46%{transform:translateY(0)scale(1)}52%{animation-timing-function:cubic-bezier(.1,.55,.5,1);transform:translateY(0)scale(1.2,.78)}60%{transform:translateY(-10px)scale(.94,1.07)}to{transform:translateY(-86px)}}@keyframes splash-spin{to{transform:rotate(360deg)}}@keyframes splash-shadow{0%,to{opacity:.35;transform:scale(.45)}50%{opacity:1;transform:scale(1.1)}}.splash__logo{letter-spacing:.01em;color:#fff;text-shadow:0 3px #2b7bc0,0 6px 14px #143c6e40;margin-top:6px;font-size:44px;font-weight:700}.splash__bar{background:#ffffff8c;border-radius:99px;width:180px;height:10px;margin-top:18px;overflow:hidden;box-shadow:inset 0 1px 2px #143c6e33}.splash__bar i{border-radius:inherit;background:linear-gradient(90deg,#8fd16a,#2fb34a);width:0;height:100%;animation:1.6s cubic-bezier(.3,.7,.4,1) forwards splash-load;display:block}@keyframes splash-load{to{width:100%}}.splash__hint{color:#2b6a9c;opacity:.8;margin-top:10px;font:700 13px/1 system-ui,sans-serif}@media (prefers-reduced-motion:reduce){.splash__ball,.splash__ball i,.splash__shadow{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-lVOqyQGG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bo6LBUkh.css">
   </head>
   <body>
+    <div id="splash" aria-hidden="true">
+      <div class="splash__court"><div class="splash__shadow"></div><div class="splash__ball"><i></i></div></div>
+      <div class="splash__logo">Rally Up!</div>
+      <div class="splash__bar"><i></i></div>
+      <div class="splash__hint">Gonfio le palline…</div>
+    </div>
     <div id="app"></div>
   </body>
 </html>
